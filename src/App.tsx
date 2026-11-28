@@ -3,6 +3,7 @@ import RightsForm from './components/RightsForm';
 import ResultsTable from './components/ResultsTable';
 import OwnerPicker, { type AddedOwner } from './components/OwnerPicker';
 import VersionCompare from './components/VersionCompare';
+import Credit from './components/Credit';
 import { DATASETS, DEFAULT_VERSION, VERSION_IDS, ownerRows, type VersionId } from './data/datasets';
 import { computeRows, type RightRow } from './lib/rows';
 
@@ -234,6 +235,7 @@ export default function App() {
           ייעוץ משפטי, ייעוץ תכנוני או אישור תכנוני כלשהו.
         </p>
       </footer>
+      <Credit />
     </div>
   );
 }

@@ -1,0 +1,66 @@
+Copyright (c) 2026 Avishay Bar (https://avishay.co.il). All rights reserved.
+
+מחשבון זכויות בנייה — מתחם 13 חדרה (Compound 13 rights calculator)
+https://github.com/avishayil/compound-13-tables
+
+ALL RIGHTS RESERVED — ATTRIBUTION REQUIRED
+==========================================
+
+This repository and everything in it — the source code, tests, scripts, documentation, data compilations,
+design, text and graphics, and the web application published from it (together, "the Work") — are the
+exclusive property of Avishay Bar ("the Author"). The Work is published so that people can see it and use the
+hosted application. It is NOT open source.
+
+1. No licence except as stated here
+   No right or licence is granted except the limited permissions in section 2. Without the Author's prior
+   written permission you may not copy, reproduce, modify, translate, adapt, merge, publish, distribute,
+   sublicense, sell, rent, host, deploy, or create derivative works of the Work or of any part of it, and you
+   may not use it, in whole or in part, to train or build another product or service.
+
+2. What you may do without asking
+   (a) View the Work on GitHub, and use the hosted application at https://avishay.co.il/compound-13-tables/ for your own
+       personal, non-commercial purposes.
+   (b) Share links to the repository or to the hosted application.
+   (c) Quote short excerpts, or share results that the application produced for you, in a discussion, a meeting
+       or a review — provided you give the attribution required in section 3.
+   GitHub's Terms of Service let other GitHub users view and fork public repositories on GitHub. A fork does
+   not receive any right beyond this section, and must keep this file and all credits unchanged.
+
+3. Attribution is required
+   Every permitted use, and every use the Author permits in writing, must credit the Author clearly and
+   visibly, close to where the Work or its results appear, as:
+
+       Avishay Bar (אבישי בר) — https://avishay.co.il
+
+   with a link to https://github.com/avishayil/compound-13-tables where practical. You may not remove, hide or change
+   copyright notices, credits (including the credit in the application's footer) or this file, and you may not
+   suggest that the Author endorses you or your use.
+
+4. Contributions
+   If you send a contribution (an issue, a pull request, a suggestion or otherwise), you confirm that you have
+   the right to send it and you grant the Author a perpetual, worldwide, irrevocable, royalty-free right to use,
+   change and license it as part of the Work, under these terms or any others.
+
+5. Third-party material
+   Open-source dependencies remain under their own licences. Public planning documents, maps and data
+   published by Israeli authorities and included for reference remain subject to their own terms; this file
+   does not claim them. The Author's selection, arrangement, extraction, verification and presentation of
+   that material are part of the Work.
+
+6. No warranty, not advice
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+   THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY AND NON-INFRINGEMENT. IN NO
+   EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
+   CONNECTION WITH THE WORK OR ITS USE. The application's results are estimates only. They are not an
+   appraisal, nor legal, tax, planning, mortgage or investment advice.
+
+7. Ending
+   Any use outside these terms ends every permission you had under them, automatically and immediately.
+
+For permission, a commercial licence or any question: https://avishay.co.il · https://github.com/avishayil
+
+---------------------------------------------------------------------------------------------------------------
+בקצרה, בעברית: כל הזכויות שמורות לאבישי בר (Avishay Bar). מותר לצפות בקוד ולהשתמש באפליקציה המפורסמת לצורך
+אישי ולא מסחרי, ולצטט קטעים קצרים או תוצאות — רק עם קרדיט ברור: "אבישי בר — avishay.co.il". כל העתקה, שינוי,
+הפצה, אירוח, שימוש מסחרי או יצירה נגזרת דורשים אישור מראש ובכתב. אין להסיר את הקרדיט או את הקובץ הזה. הנוסח
+המחייב הוא הנוסח האנגלי שלמעלה. האפליקציה נותנת אומדנים בלבד — לא שומה ולא ייעוץ משפטי, מיסוי או השקעות.
